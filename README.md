@@ -16,7 +16,7 @@ Entry-level IT specialist focused on Python, networking, and automation. I build
 
 ## Featured projects
 
-### [NetReaper](https://github.com/Qatwi/dae_1-week)
+### [NetReaper](https://github.com/Qatwi/NetReaper)
 A Python network security scanner for reconnaissance, port scanning, service discovery, and vulnerability intelligence. It integrates Nmap, Scapy, and CVE analysis for educational and authorized testing.
 
 ### [Scanner-Network](https://github.com/Qatwi/Scanner-Network)
